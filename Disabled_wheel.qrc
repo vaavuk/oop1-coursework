@@ -1,0 +1,17 @@
+<RCC>
+    <qresource>
+        <file>Disabled_wheel.qmlproject</file>
+        <file>GameView.qml</file>
+        <file>images/aboba.png</file>
+        <file>images/exit_button.png</file>
+        <file>images/logo.png</file>
+        <file>images/logo_fa.png</file>
+        <file>images/main_menu_bg.png</file>
+        <file>images/sprites/wheelchair.png</file>
+        <file>images/start_button.png</file>
+        <file>Main.qml</file>
+        <file>MenuView.qml</file>
+        <file>SplashScreen.qml</file>
+        <file>WorldRenderer.qml</file>
+    </qresource>
+</RCC>

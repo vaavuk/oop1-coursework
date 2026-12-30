@@ -1,0 +1,25 @@
+import QmlProject
+
+Project {
+    // Указываем точку входа для предпросмотра в Design Studio
+    mainFile: "Main.qml"
+
+    /* Указываем папки, где Design Studio должна искать QML-файлы */
+    QmlFiles {
+        directory: "."
+        recursive: true
+    }
+
+    /* Указываем папки с графикой и ресурсами (картинки, звуки) */
+    ImageFiles {
+        directory: "."
+        recursive: true
+    }
+
+    /* Подключаем базовые модули Qt Quick */
+    ImportPaths {
+        path: "."
+    }
+
+    mainUiFile: "images/aboba.png"
+}
